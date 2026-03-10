@@ -1,0 +1,53 @@
+# OS generated files
+.DS_Store
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# Editor files
+*.swp
+*.swo
+*~
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+
+# Build artifacts
+_build/
+_output/
+*.pdf
+*.epub
+*.mobi
+*.html
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.env
+venv/
+.venv/
+*.egg-info/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# LaTeX (if used)
+*.aux
+*.log
+*.out
+*.toc
+*.bbl
+*.blg
+*.synctex.gz
+
+# Temporary files
+*.tmp
+*.bak
+*.orig
+drafts/*.tmp
+
+# Node (if using tooling)
+node_modules/
+package-lock.json
